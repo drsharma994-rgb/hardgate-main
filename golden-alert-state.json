@@ -130,7 +130,7 @@
       "expired": true
     },
     "STRK": {
-      "at": "2026-12-08T00:36:30.860Z",
+      "at": "2026-12-08T02:27:15.902Z",
       "score": 4,
       "fresh": true,
       "ago": 2,
@@ -677,7 +677,7 @@
       "expired": true
     }
   },
-  "lastRunAt": "2026-12-08T00:36:54.813Z",
+  "lastRunAt": "2026-12-08T02:27:40.299Z",
   "scanned": 505,
   "cards": 0
 }
