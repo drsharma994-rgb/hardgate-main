@@ -1,28 +1,28 @@
 {
   "claim": "GOLD SWING @2R: tape-aligned + regime-fit + htf-confirm + hurst-regime all agree. In-sample 44.2% hit vs 31.6% tape-alone (z +5.68, n=608, close-by-close alignment), frozen before the cutoff.",
   "cutoff": "2026-08-28T00:00:00Z",
-  "lastCheckedDate": "2026-12-12",
+  "lastCheckedDate": "2026-12-13",
   "status": "undecided",
-  "verdict": "Not separated yet: stack 31.7% vs tape 29.1% (z +1.00).",
+  "verdict": "Not separated yet: stack 31.7% vs tape 28.3% (z +1.33).",
   "confidence": 27.4,
   "swing2R": {
     "every": {
-      "n": 3851,
-      "wins": 1119,
-      "hitPct": 29.1,
-      "expR": -0.128
+      "n": 3918,
+      "wins": 1131,
+      "hitPct": 28.9,
+      "expR": -0.134
     },
     "tape": {
-      "n": 1404,
+      "n": 1444,
       "wins": 409,
-      "hitPct": 29.1,
-      "expR": -0.126
+      "hitPct": 28.3,
+      "expR": -0.15
     },
     "stack2of3": {
-      "n": 1122,
+      "n": 1162,
       "wins": 290,
-      "hitPct": 25.8,
-      "expR": -0.225
+      "hitPct": 25,
+      "expR": -0.251
     },
     "stack3of3": {
       "n": 410,
@@ -30,69 +30,69 @@
       "hitPct": 31.7,
       "expR": -0.049
     },
-    "zStackVsTape": 1,
-    "judgedBars": 620,
+    "zStackVsTape": 1.33,
+    "judgedBars": 626,
     "firstBar": "2026-08-28",
-    "lastBar": "2026-12-09"
+    "lastBar": "2026-12-10"
   },
   "scalpControl2R": {
     "every": {
-      "n": 16760,
-      "wins": 4989,
+      "n": 16799,
+      "wins": 5012,
       "hitPct": 29.8,
-      "expR": -0.107
+      "expR": -0.105
     },
     "tape": {
-      "n": 6923,
-      "wins": 2092,
+      "n": 6945,
+      "wins": 2098,
       "hitPct": 30.2,
-      "expR": -0.093
+      "expR": -0.094
     },
     "stack2of3": {
-      "n": 5562,
-      "wins": 1774,
+      "n": 5583,
+      "wins": 1780,
       "hitPct": 31.9,
-      "expR": -0.043
+      "expR": -0.044
     },
     "stack3of3": {
-      "n": 2620,
-      "wins": 892,
-      "hitPct": 34,
-      "expR": 0.021
+      "n": 2622,
+      "wins": 894,
+      "hitPct": 34.1,
+      "expR": 0.023
     },
-    "zStackVsTape": 3.6,
-    "judgedBars": 2537,
+    "zStackVsTape": 3.66,
+    "judgedBars": 2560,
     "firstBar": "2026-08-28",
-    "lastBar": "2026-12-11"
+    "lastBar": "2026-12-12"
   },
   "scalpControl1R": {
     "every": {
-      "n": 18704,
-      "wins": 8682,
-      "hitPct": 46.4,
-      "expR": -0.072
+      "n": 18756,
+      "wins": 8718,
+      "hitPct": 46.5,
+      "expR": -0.07
     },
     "tape": {
-      "n": 7715,
-      "wins": 3565,
+      "n": 7740,
+      "wins": 3574,
       "hitPct": 46.2,
       "expR": -0.076
     },
     "stack2of3": {
-      "n": 6163,
-      "wins": 2934,
+      "n": 6187,
+      "wins": 2943,
       "hitPct": 47.6,
-      "expR": -0.048
+      "expR": -0.049
     },
     "stack3of3": {
-      "n": 2927,
-      "wins": 1445,
+      "n": 2929,
+      "wins": 1447,
       "hitPct": 49.4,
-      "expR": -0.013
+      "expR": -0.012
     },
-    "zStackVsTape": 2.92,
-    "judgedBars": 2537,
+    "zStackVsTape": 2.98,
+    "judgedBars": 2560,
     "firstBar": "2026-08-28",
-    "lastBar": "2026-12-11"
+    "lastBar": "2026-12-12"
   }
 }
