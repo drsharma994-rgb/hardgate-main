@@ -1,7 +1,7 @@
 {
   "claim": "GOLD SWING @2R: tape-aligned + regime-fit + htf-confirm + hurst-regime all agree. In-sample 44.2% hit vs 31.6% tape-alone (z +5.68, n=608, close-by-close alignment), frozen before the cutoff.",
   "cutoff": "2026-08-28T00:00:00Z",
-  "lastCheckedDate": "2026-12-14",
+  "lastCheckedDate": "2026-12-15",
   "status": "undecided",
   "verdict": "Not separated yet: stack 31.7% vs tape 28.0% (z +1.45).",
   "confidence": 27.4,
@@ -31,68 +31,68 @@
       "expR": -0.049
     },
     "zStackVsTape": 1.45,
-    "judgedBars": 632,
+    "judgedBars": 639,
     "firstBar": "2026-08-28",
-    "lastBar": "2026-12-11"
+    "lastBar": "2026-12-12"
   },
   "scalpControl2R": {
     "every": {
-      "n": 16961,
-      "wins": 5059,
-      "hitPct": 29.8,
-      "expR": -0.105
+      "n": 17239,
+      "wins": 5099,
+      "hitPct": 29.6,
+      "expR": -0.113
     },
     "tape": {
-      "n": 7007,
-      "wins": 2111,
-      "hitPct": 30.1,
-      "expR": -0.096
+      "n": 7096,
+      "wins": 2120,
+      "hitPct": 29.9,
+      "expR": -0.104
     },
     "stack2of3": {
-      "n": 5645,
-      "wins": 1793,
-      "hitPct": 31.8,
-      "expR": -0.047
+      "n": 5734,
+      "wins": 1802,
+      "hitPct": 31.4,
+      "expR": -0.057
     },
     "stack3of3": {
-      "n": 2654,
-      "wins": 896,
-      "hitPct": 33.8,
-      "expR": 0.013
+      "n": 2710,
+      "wins": 904,
+      "hitPct": 33.4,
+      "expR": 0.001
     },
-    "zStackVsTape": 3.44,
-    "judgedBars": 2585,
+    "zStackVsTape": 3.34,
+    "judgedBars": 2614,
     "firstBar": "2026-08-28",
-    "lastBar": "2026-12-13"
+    "lastBar": "2026-12-14"
   },
   "scalpControl1R": {
     "every": {
-      "n": 18918,
-      "wins": 8794,
-      "hitPct": 46.5,
-      "expR": -0.07
+      "n": 19231,
+      "wins": 8913,
+      "hitPct": 46.3,
+      "expR": -0.073
     },
     "tape": {
-      "n": 7802,
-      "wins": 3599,
-      "hitPct": 46.1,
-      "expR": -0.077
+      "n": 7926,
+      "wins": 3643,
+      "hitPct": 46,
+      "expR": -0.081
     },
     "stack2of3": {
-      "n": 6249,
-      "wins": 2968,
-      "hitPct": 47.5,
-      "expR": -0.05
+      "n": 6373,
+      "wins": 3012,
+      "hitPct": 47.3,
+      "expR": -0.055
     },
     "stack3of3": {
-      "n": 2961,
-      "wins": 1454,
-      "hitPct": 49.1,
-      "expR": -0.018
+      "n": 3017,
+      "wins": 1462,
+      "hitPct": 48.5,
+      "expR": -0.031
     },
-    "zStackVsTape": 2.76,
-    "judgedBars": 2585,
+    "zStackVsTape": 2.34,
+    "judgedBars": 2614,
     "firstBar": "2026-08-28",
-    "lastBar": "2026-12-13"
+    "lastBar": "2026-12-14"
   }
 }
