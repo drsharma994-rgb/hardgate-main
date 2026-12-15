@@ -683,9 +683,17 @@
       "ago": 3,
       "crossDay": "2026-12-09",
       "expired": true
+    },
+    "SHELL": {
+      "at": "2026-12-15T08:54:09.177Z",
+      "score": 5,
+      "fresh": true,
+      "ago": 2,
+      "crossDay": "2026-12-12",
+      "expired": true
     }
   },
-  "lastRunAt": "2026-12-15T07:03:46.612Z",
+  "lastRunAt": "2026-12-15T08:54:22.744Z",
   "scanned": 507,
   "cards": 0
 }
