@@ -677,7 +677,7 @@
       "expired": true
     },
     "EDEN": {
-      "at": "2026-12-19T14:26:38.610Z",
+      "at": "2026-12-19T16:17:42.516Z",
       "score": 3,
       "fresh": true,
       "ago": 9,
@@ -685,15 +685,15 @@
       "expired": true
     },
     "SHELL": {
-      "at": "2026-12-18T07:02:44.147Z",
-      "score": 2,
+      "at": "2026-12-19T16:17:44.773Z",
+      "score": 0,
       "fresh": true,
-      "ago": 5,
+      "ago": 6,
       "crossDay": "2026-12-12",
       "expired": true
     }
   },
-  "lastRunAt": "2026-12-19T14:26:53.440Z",
+  "lastRunAt": "2026-12-19T16:17:57.305Z",
   "scanned": 505,
   "cards": 0
 }
