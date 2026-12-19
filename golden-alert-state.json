@@ -685,15 +685,15 @@
       "expired": true
     },
     "SHELL": {
-      "at": "2026-12-19T19:59:16.627Z",
-      "score": 0,
+      "at": "2026-12-19T21:50:11.711Z",
+      "score": 2,
       "fresh": true,
       "ago": 6,
       "crossDay": "2026-12-12",
       "expired": true
     }
   },
-  "lastRunAt": "2026-12-19T19:59:29.478Z",
+  "lastRunAt": "2026-12-19T21:50:24.375Z",
   "scanned": 505,
   "cards": 0
 }
