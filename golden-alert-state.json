@@ -388,11 +388,12 @@
       "expired": true
     },
     "SOMI": {
-      "at": "2026-10-05T19:06:23.911Z",
-      "score": 5,
+      "at": "2026-12-20T05:13:18.049Z",
+      "score": 4,
       "fresh": true,
-      "ago": 6,
-      "crossDay": "2026-09-29"
+      "ago": 4,
+      "crossDay": "2026-12-15",
+      "expired": true
     },
     "STEEM": {
       "at": "2026-10-05T19:06:23.605Z",
@@ -685,7 +686,7 @@
       "expired": true
     },
     "SHELL": {
-      "at": "2026-12-20T03:22:25.104Z",
+      "at": "2026-12-20T05:13:13.595Z",
       "score": 3,
       "fresh": true,
       "ago": 7,
@@ -693,7 +694,7 @@
       "expired": true
     }
   },
-  "lastRunAt": "2026-12-20T03:22:44.589Z",
+  "lastRunAt": "2026-12-20T05:13:33.313Z",
   "scanned": 505,
   "cards": 0
 }
