@@ -388,7 +388,7 @@
       "expired": true
     },
     "SOMI": {
-      "at": "2026-12-20T05:13:18.049Z",
+      "at": "2026-12-20T07:04:04.576Z",
       "score": 4,
       "fresh": true,
       "ago": 4,
@@ -686,7 +686,7 @@
       "expired": true
     },
     "SHELL": {
-      "at": "2026-12-20T05:13:13.595Z",
+      "at": "2026-12-20T07:04:01.776Z",
       "score": 3,
       "fresh": true,
       "ago": 7,
@@ -694,7 +694,7 @@
       "expired": true
     }
   },
-  "lastRunAt": "2026-12-20T05:13:33.313Z",
+  "lastRunAt": "2026-12-20T07:04:14.761Z",
   "scanned": 505,
   "cards": 0
 }
